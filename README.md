@@ -33,6 +33,7 @@ We aim to provide a dynamic resource where users can find the latest optimizatio
 - Software
   - [Common Recommendations](software/common/README.md)
   - [Cassandra](software/cassandra/README.md)
+  - [ClickHouse](software/clickhouse/README.md)
       - [Cassandra QAT](software/cassandra/QAT/README.md)
   - [Envoy](software/envoy/README.md)
   - [Gluten](software/gluten/README.md)
